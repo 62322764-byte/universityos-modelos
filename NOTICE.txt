@@ -1,0 +1,9 @@
+Gemma is provided under and subject to the Gemma Terms of Use found at gemma.ai/resources/terms
+
+Gemma Terms of Use: https://gemma.ai/resources/terms/
+Gemma Prohibited Use Policy: https://gemma.ai/resources/prohibited-use/
+
+File: gemma3-1b-it-int4.task (unmodified copy of litert-community/Gemma3-1B-IT)
+SHA-256: e3d981c01aeaaac69a84ffa0d4be13281b3176731063f1bea1c9fe6887bd9dee
+Size: 554661243 bytes
+Distributed for University OS users, who must accept the Gemma Terms of Use and the Prohibited Use Policy before downloading.
